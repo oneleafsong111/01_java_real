@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0d48bba5-ea1e-4f9e-b219-4ab70d42dd2c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/practice/hard/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/practice/nomal/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section01/array/Application03.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section02/dimenstional/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section02/dimenstional/Application2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section02/dimenstional/Application3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section03/copy/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap05-array-lecture-source/src/main/java/com/ohgiraffers/section03/copy/Application2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem1/Application1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem1/Monster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem2/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem2/Monster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem3/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section02/encapsulation/problem3/Monster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section03/abstraction/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section03/abstraction/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section03/abstraction/CarRacer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section03/dto/MemberDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section05/overloading/OverloadingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section05/parameter/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section05/parameter/ParameterTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section05/parameter/RectAngle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section06/finalkeyword/FinalTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section06/statickeyword/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section06/statickeyword/StaticTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section07/initblock/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section07/initblock/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section08/objectarray/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section08/objectarray/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section4/constructor/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../chap06-class-and-object-lecture-source/src/main/java/com/ohjiraffers/section4/constructor/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/JavaTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/JavaTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/practice/level01/basic/Question.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/practice/level02/normal/Question.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section01/literal/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section01/literal/Application2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section02/variable/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section02/variable/Application2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section02/variable/Application3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section03/constant/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section04/overflow/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section05/type/casting/Applicataion1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap01-Iiteral-and-variable-lecture-source/src/main/java/com/ohgiraffers/section05/type/casting/Application2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/com/ohgiraffers/section06/ternary/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section01/arithmetic/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section02/assignment/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section03/increment/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section04/comparison/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section05/logical/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap02-operator-lecture-source/src/main/java/com/ohgiraffers/section05/logical/Application2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/src/main/java/org/ohgiraffers/section01/method/Application1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/src/main/java/org/ohgiraffers/section01/method/Application2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/src/main/java/org/ohgiraffers/section01/method/Application3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/src/main/java/org/ohgiraffers/section01/method/Application4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_java/chap03-method-and-api-lecture-source/src/main/java/org/ohgiraffers/section01/method/Application5.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5684464691417918E-10" />
+      <entry key="MS500" value="0.012374547403579584" />
+      <entry key="S2" value="0.5696303019896362" />
+      <entry key="S5" value="1.6211838518104298" />
+      <entry key="S10" value="2.527414356169017" />
+      <entry key="S30" value="3.877101251217429" />
+      <entry key="S60" value="5.831866460833176" />
+      <entry key="M2" value="12.991434364611811" />
+      <entry key="M5" value="36.09118648813616" />
+      <entry key="M10" value="61.19511748812161" />
+      <entry key="M15" value="77.96371086362548" />
+      <entry key="M30" value="114.38414593541413" />
+      <entry key="H1" value="163.5228140516899" />
+      <entry key="H2" value="213.6357400971146" />
+      <entry key="H4" value="251.60697704787617" />
+      <entry key="D1" value="293.28929244018445" />
+      <entry key="W1" value="301.58139558724207" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000004279" />
+      <entry key="S10" value="1.000000942627226" />
+      <entry key="S30" value="1.0228073344348787" />
+      <entry key="S60" value="1.3794384925989627" />
+      <entry key="M2" value="2.8532838080732583" />
+      <entry key="M5" value="7.260453482132192" />
+      <entry key="M10" value="13.162934705383224" />
+      <entry key="M15" value="18.242485655655383" />
+      <entry key="M30" value="31.475103790204138" />
+      <entry key="H1" value="50.5546235858441" />
+      <entry key="H2" value="70.1378322558719" />
+      <entry key="H4" value="84.96235406493865" />
+      <entry key="D1" value="101.21603748820037" />
+      <entry key="W1" value="104.44727073744117" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.008200911704827412" />
+      <entry key="MS500" value="0.39410793107649256" />
+      <entry key="S2" value="1.3345454998621122" />
+      <entry key="S5" value="2.483423548624117" />
+      <entry key="S10" value="3.4350997938248784" />
+      <entry key="S30" value="4.856251155619674" />
+      <entry key="S60" value="7.1730096724121575" />
+      <entry key="M2" value="15.78862725540966" />
+      <entry key="M5" value="43.27993223091542" />
+      <entry key="M10" value="74.2925740116363" />
+      <entry key="M15" value="96.14730029324778" />
+      <entry key="M30" value="145.81085537689816" />
+      <entry key="H1" value="214.04014104433065" />
+      <entry key="H2" value="283.74846569256107" />
+      <entry key="H4" value="336.55439684508616" />
+      <entry key="D1" value="394.50241365965957" />
+      <entry key="W1" value="406.02823769922264" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3OB8Mpckior6zITociO1eInhZ2V" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.chap08-polymorphism-lecture-source [:com.ohgiraffers.section01.polymorphism.Application.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap08-polymorphism-lecture-source [:com.ohgiraffers.section01.polymorphism.Application2.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap08-polymorphism-lecture-source [:com.ohgiraffers.section01.polymorphism.Application3.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.chap08-polymorphism-lecture-source [:com.ohgiraffers.section01.polymorphism.Application4.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0d48bba5-ea1e-4f9e-b219-4ab70d42dd2c" name="Changes" comment="" />
+      <created>1798605556886</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798605556886</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
